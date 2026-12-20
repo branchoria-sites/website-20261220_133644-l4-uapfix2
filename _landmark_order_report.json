@@ -1,0 +1,92 @@
+{
+  "site_id": "legacy-1af7a55b523487422c9f",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "pages": [
+    {
+      "path": "Unidentified_Anomalous_Phenomena_9309c7.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "Unidentified_Anomalous_Phenomena_9309c7_aaro_uap_case_files_8860b6.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "Unidentified_Anomalous_Phenomena_9309c7_index.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "Unidentified_Anomalous_Phenomena_9309c7_uap_sensor_lookalikes_0393b5.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    }
+  ]
+}

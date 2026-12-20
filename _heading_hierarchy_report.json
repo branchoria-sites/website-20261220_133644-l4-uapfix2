@@ -1,0 +1,419 @@
+{
+  "site_id": "legacy-1af7a55b523487422c9f",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Unidentified_Anomalous_Phenomena_9309c7.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How to Tell Resolved UAP Cases From Speculation",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 988,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 7303,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 7448,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "UAP is a reporting category, not an alien verdict",
+            "position": 8420,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "From Blue Book to AARO: how the files got here",
+            "position": 18012,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Nimitz encounter and the Navy videos",
+            "position": 29859,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the official numbers do—and do not—show",
+            "position": 39054,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Congress, whistleblowers, and the evidence gap",
+            "position": 50772,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why sensors mislead",
+            "position": 59720,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stigma, reporting, and the missing data",
+            "position": 67855,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a credible scientific approach looks like",
+            "position": 73314,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to read a UAP claim",
+            "position": 82098,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 95241,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Area 51 Aliens UFO Art Poster A3 Size",
+            "position": 101406,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Over Desert Highway Sci-Fi Abduction Poster Print Framed Canvas Wall Art",
+            "position": 107705,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Large They're Here Bob Lazar Story UFO UAP Flying Saucer Area 51 Wall Art Poster",
+            "position": 114071,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "I Want To Believe UFO Poster Giclée Fine Art Heavyweight Print",
+            "position": 119919,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 123904,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 19,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Unidentified_Anomalous_Phenomena_9309c7_aaro_uap_case_files_8860b6.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "AARO's UAP Files: What 1,600 Reports Reveal and Leave Open",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 397,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 6470,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 6615,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Read an AARO case file in five checks",
+            "position": 8411,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What “unresolved” means in AARO’s categories",
+            "position": 20520,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The path from 144 reports to more than 1,600",
+            "position": 28331,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Ordinary causes dominate, but the residue is not one thing",
+            "position": 37835,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Case Resolution Reports: how GOFAST was closed",
+            "position": 46988,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Transparency, independence and the historical-record fight",
+            "position": 52176,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Pitfalls that turn a data gap into a mystery",
+            "position": 62839,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "When an open case should change your mind",
+            "position": 74086,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 80450,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "UFO Poster, Alien Abduction Wall Art, Retro Sci Fi A4 Holographic Print LGBTQ+",
+            "position": 86215,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO TV Show Poster T-shirt",
+            "position": 91486,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Over Desert Highway Sci-Fi Abduction Poster Print Framed Canvas Wall Art",
+            "position": 97794,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "I Want To Believe UFO Poster Giclée Fine Art Heavyweight Print",
+            "position": 103630,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 107615,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 18,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Unidentified_Anomalous_Phenomena_9309c7_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Unidentified Anomalous Phenomena: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Unidentified Anomalous Phenomena",
+            "position": 54,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Unidentified_Anomalous_Phenomena_9309c7_uap_sensor_lookalikes_0393b5.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Why UAP Videos Mislead: Range, Glare and Common Lookalikes",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 398,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4428,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4573,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why unknown range turns a dot into a miracle",
+            "position": 6400,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How cameras and infrared sensors add motion and shape",
+            "position": 14138,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why radar is not a shortcut past the sensor problem",
+            "position": 20538,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Common lookalikes: balloons, drones, fireballs and satellite glints",
+            "position": 26124,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What calibrated multi-sensor data changes",
+            "position": 41224,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to tell a strong UAP clip from a weak one",
+            "position": 57524,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 75034,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "UFO TV Show Poster T-shirt",
+            "position": 81177,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Poster, Alien Abduction Wall Art, Retro Sci Fi A4 Holographic Print LGBTQ+",
+            "position": 87003,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Large They're Here Bob Lazar Story UFO UAP Flying Saucer Area 51 Wall Art Poster",
+            "position": 92394,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Area 51 Aliens UFO Art Poster A3 Size",
+            "position": 98674,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 103597,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

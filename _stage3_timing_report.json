@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "page_count": 3,
+  "total_page_seconds": 41.8072,
+  "average_page_seconds": 13.9357,
+  "phase_totals_seconds": {
+    "media_svg": 35.2805,
+    "monetization": 2.7882,
+    "youtube": 1.4603,
+    "quality_write": 1.1859,
+    "content_assembly": 0.8893,
+    "content_cleanup_final": 0.1354,
+    "internal_links": 0.0661,
+    "content_cleanup_initial": 0.0012,
+    "preparation": 0.0003
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Unidentified_Anomalous_Phenomena_9309c7",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 15.679,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0343,
+        "content_cleanup_final": 0.05,
+        "media_svg": 11.5613,
+        "youtube": 0.7238,
+        "content_assembly": 0.353,
+        "monetization": 2.6698,
+        "quality_write": 0.2862
+      }
+    },
+    {
+      "base_name": "Unidentified_Anomalous_Phenomena_9309c7_uap_sensor_lookalikes_0393b5",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.4833,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0104,
+        "content_cleanup_final": 0.0381,
+        "media_svg": 12.1684,
+        "youtube": 0.3278,
+        "content_assembly": 0.2555,
+        "monetization": 0.0596,
+        "quality_write": 0.6231
+      }
+    },
+    {
+      "base_name": "Unidentified_Anomalous_Phenomena_9309c7_aaro_uap_case_files_8860b6",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.6449,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0214,
+        "content_cleanup_final": 0.0473,
+        "media_svg": 11.5508,
+        "youtube": 0.4087,
+        "content_assembly": 0.2808,
+        "monetization": 0.0588,
+        "quality_write": 0.2766
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Unidentified_Anomalous_Phenomena_9309c7",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 15.679,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0343,
+        "content_cleanup_final": 0.05,
+        "media_svg": 11.5613,
+        "youtube": 0.7238,
+        "content_assembly": 0.353,
+        "monetization": 2.6698,
+        "quality_write": 0.2862
+      }
+    },
+    {
+      "base_name": "Unidentified_Anomalous_Phenomena_9309c7_aaro_uap_case_files_8860b6",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.6449,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0214,
+        "content_cleanup_final": 0.0473,
+        "media_svg": 11.5508,
+        "youtube": 0.4087,
+        "content_assembly": 0.2808,
+        "monetization": 0.0588,
+        "quality_write": 0.2766
+      }
+    },
+    {
+      "base_name": "Unidentified_Anomalous_Phenomena_9309c7_uap_sensor_lookalikes_0393b5",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.4833,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0104,
+        "content_cleanup_final": 0.0381,
+        "media_svg": 12.1684,
+        "youtube": 0.3278,
+        "content_assembly": 0.2555,
+        "monetization": 0.0596,
+        "quality_write": 0.6231
+      }
+    }
+  ],
+  "timed_pages": 3,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": false,
+    "mode": "process",
+    "worker_count": 1,
+    "workers_raw": "auto",
+    "max_workers": 2,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 0,
+    "reused_pages": 0,
+    "rebuilt_pages": 3,
+    "error_pages": 0,
+    "page_work_wall_seconds": 41.8111,
+    "rebuilt_pages_per_minute": 4.3051,
+    "queued_rebuild_pages_per_minute": 0.0,
+    "apparent_page_work_speedup": 0.9999,
+    "youtube_cache_prepare": null,
+    "process_worker_diagnostics": {
+      "completed_pages": 0,
+      "successful_pages": 0,
+      "failed_pages": 0,
+      "worker_summary": {},
+      "slowest_worker_pages": []
+    }
+  }
+}

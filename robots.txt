@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://l4-uapfix2.branchoria.com/sitemap.xml

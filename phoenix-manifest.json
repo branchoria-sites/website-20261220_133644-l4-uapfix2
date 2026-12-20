@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "legacy-1af7a55b523487422c9f",
+    "identity_source": "legacy_root_set",
+    "network": "unassigned",
+    "title": "UAP Evidence",
+    "canonical_url": "https://l4-uapfix2.branchoria.com",
+    "description": "Practical guides on UAP Evidence, organized for fast browsing and comparison.",
+    "primary_focus_id": "ufo",
+    "focus_ids": [
+      "ufo",
+      "science",
+      "history"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-125fb3d14cdf5c8928fd",
+  "previous_release_id": "",
+  "generated_at": "2026-12-20T13:32:46Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "legacy-1af7a55b523487422c9f:page:f8b75a1002670a4580303564",
+      "logical_id": "unidentified-anomalous-phenomena-9309c7",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://l4-uapfix2.branchoria.com/how-to-tell-resolved-uap-cases/",
+      "title": "How to Tell Resolved UAP Cases From Speculation",
+      "summary": "Unidentified Anomalous Phenomena (UAP) is the official umbrella term for objects or lights seen in the air, in space or at sea that cannot be readily identified. It is not a synonym for extraterrestrial technology.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "unidentified-anomalous-phenomena"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:c308f338f6e058960fc77a2f6f295fa3c02a6470d8e448c263918d6304c57968",
+      "reconciliation_fingerprint": "sha256:76a74dce238255c8cc0f61bfd94e6155f7d25a497a5797a167ea1e561ddec343",
+      "updated_at": "2026-12-20T13:32:16Z"
+    },
+    {
+      "id": "legacy-1af7a55b523487422c9f:page:3b5a3e585585e055a2fb383f",
+      "logical_id": "unidentified-anomalous-phenomena-9309c7-aaro-uap-case-files-8860b6",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://l4-uapfix2.branchoria.com/aaros-uap-files-what-1600-reports-reveal/",
+      "title": "AARO Case Files",
+      "summary": "AARO's annual reports show most resolved UAP cases have ordinary explanations while a smaller group stays open for lack of data.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "legacy-1af7a55b523487422c9f:page:f8b75a1002670a4580303564"
+      },
+      "tags": [
+        "unidentified-anomalous-phenomena",
+        "aaro-case-files"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:9404dc48b534b260af4b639afb7e58811ef784502113bb861a7472ce243bd7e3",
+      "reconciliation_fingerprint": "sha256:987d221ffcdfa25fbf35df441e6efefc513d88c48895d4b4ba782fb2608fd690",
+      "updated_at": "2026-12-20T13:32:31Z"
+    },
+    {
+      "id": "legacy-1af7a55b523487422c9f:page:37a908d81bd7e5a59d62b96e",
+      "logical_id": "unidentified-anomalous-phenomena-9309c7:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "https://l4-uapfix2.branchoria.com/unidentified-anomalous-phenomena/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Unidentified Anomalous Phenomena, covering AARO Case Files and Sensor Lookalikes.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "legacy-1af7a55b523487422c9f:page:f8b75a1002670a4580303564"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:c974484852c6f85ee605702f7e24ff301b4cb51f1bf275336cf63e7bcbb6b195",
+      "reconciliation_fingerprint": "sha256:13829aebd8ccf409520352c4e4b4df3d09f525f1dda2417d7d0e0426752e3c3d",
+      "updated_at": "2026-12-20"
+    },
+    {
+      "id": "legacy-1af7a55b523487422c9f:page:675cd4ba12eebc813caa5d24",
+      "logical_id": "unidentified-anomalous-phenomena-9309c7-uap-sensor-lookalikes-0393b5",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://l4-uapfix2.branchoria.com/why-uap-videos-mislead-range-glare/",
+      "title": "Sensor Lookalikes",
+      "summary": "Most striking UAP clips depend on missing range data, while balloons, drones, glare and camera motion can explain them.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "legacy-1af7a55b523487422c9f:page:f8b75a1002670a4580303564"
+      },
+      "tags": [
+        "unidentified-anomalous-phenomena",
+        "sensor-lookalikes"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:5b797190c300164a02299bd6c645d368af7891cc323e67d7c60be6a3e93ef130",
+      "reconciliation_fingerprint": "sha256:9f9fed117e844c2a248cfbcf2340d8eab31562284b00daef8fb9051475396f81",
+      "updated_at": "2026-12-20T13:32:44Z"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+ "schema_version": 1,
+ "constraint": "TITLE_SERP_BOUND_V1",
+ "bound": 60,
+ "audited": 4,
+ "violations": 0,
+ "findings": [],
+ "grants_authority": false,
+ "enforced_findings": [
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Unidentified_Anomalous_Phenomena_9309c7_aaro_uap_case_files_8860b6",
+   "title": "AARO's UAP Files: What 1,600 Reports Reveal and Leave Open | UAP Files",
+   "char_count": 70,
+   "bound": 60,
+   "derived_serp_title": "AARO's UAP Files: What 1,600 Reports Reveal",
+   "source_title": "AARO's UAP Files: What 1,600 Reports Reveal and Leave Open",
+   "composed_title": "AARO's UAP Files: What 1,600 Reports Reveal and Leave Open | UAP Files",
+   "suffix_overhead_chars": 12,
+   "page_title_budget": 48,
+   "composed_derived_serp_title": "AARO's UAP Files: What 1,600 Reports Reveal | UAP Files",
+   "actionable": true,
+   "unsatisfiable": false,
+   "seo_title_set": true
+  },
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Unidentified_Anomalous_Phenomena_9309c7_uap_sensor_lookalikes_0393b5",
+   "title": "Why UAP Videos Mislead: Range, Glare and Common Lookalikes | UAP Files",
+   "char_count": 70,
+   "bound": 60,
+   "derived_serp_title": "Why UAP Videos Mislead: Range, Glare and Common",
+   "source_title": "Why UAP Videos Mislead: Range, Glare and Common Lookalikes",
+   "composed_title": "Why UAP Videos Mislead: Range, Glare and Common Lookalikes | UAP Files",
+   "suffix_overhead_chars": 12,
+   "page_title_budget": 48,
+   "composed_derived_serp_title": "Why UAP Videos Mislead: Range, Glare and Common | UAP Files",
+   "actionable": true,
+   "unsatisfiable": false,
+   "seo_title_set": true
+  }
+ ]
+}
